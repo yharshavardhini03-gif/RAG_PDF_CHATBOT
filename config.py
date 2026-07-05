@@ -1,0 +1,8 @@
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
+UPLOAD_FOLDER = "uploads"
+VECTOR_DB_PATH = "vectorstore"
